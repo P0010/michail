@@ -1,0 +1,10 @@
+fastapi
+pydantic[email]
+uvicorn[standart]
+sqlalchemy[asyncio]
+alembic
+bcrypt
+python-jose
+strawberry-graphql[debug-server] 
+secretstorage
+python-multipart
